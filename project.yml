@@ -1,0 +1,26 @@
+name: NamIOSStudio
+options:
+  bundleIdPrefix: com.namiosstudio
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  NamIOSStudio:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: NamIOSStudio
+        excludes:
+          - "**/*.DS_Store"
+    settings:
+      base:
+        INFOPLIST_FILE: NamIOSStudio/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.namiosstudio.editor
+        MARKETING_VERSION: "2.6"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: NO
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGNING_IDENTITY: ""
